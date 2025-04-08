@@ -194,11 +194,8 @@
     "templating": {
       "list": [
         {
-          "current": {
-            "text": "raw-logs",
-            "value": "raw-logs"
-          },
-          "datasource": "de8okce9i6tc0e",
+          "current": {},
+          "datasource": "loki",
           "definition": "label_values(job)",
           "includeAll": false,
           "label": "App",
